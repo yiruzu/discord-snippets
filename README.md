@@ -1,4 +1,4 @@
-# Vencord CSS Snippets
+# Discord CSS Snippets
 
 > [!WARNING]
 > Snippets may occasionally break after a new Discord update. Fixes will be released shortly afterward. If the issue persists, please open an issue.
@@ -8,7 +8,6 @@
 | Snippet | Description | Image |
 | ------- | ----------- | ----- |
 | <p align="center">[UserActivityRedesign](snippets/UserActivityRedesign/)<br><br>**[Download](https://raw.githubusercontent.com/yiruzu/vencord-snippets/refs/heads/main/snippets/UserActivityRedesign/import.css)**</p> | Revamps the user and activity panels with a twist to the default design and highlights the Spotify cover art in the music player. | <img valign='middle' alt='UserActivityRedesign' src='docs/media/UserActivityRedesign_after.png' width='700px'/> |
-| <p align="center">[StickyPager](snippets/StickyPager/)<br><br>**[Download](https://raw.githubusercontent.com/yiruzu/vencord-snippets/refs/heads/main/snippets/StickyPager/import.css)**</p> | Makes the search page selector sticky, so you can always access it while scrolling. | <img valign='middle' alt='StickyPager' src='docs/media/StickyPager_after.png' width='700px'/> |
 | <p align="center">[BubbleUsernames](snippets/BubbleUsernames/)<br><br>**[Download](https://raw.githubusercontent.com/yiruzu/vencord-snippets/refs/heads/main/snippets/BubbleUsernames/import.css)**</p> | Adds a clean role color matching background to usernames. | <img valign='middle' alt='BubbleUsernames' src='docs/media/BubbleUsernames_after.png' width='700px'/> |
 
 ## `🛠️`丨Installation
